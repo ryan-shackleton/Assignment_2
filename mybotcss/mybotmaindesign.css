@@ -1,0 +1,112 @@
+/*
+Description: Main Design for AI Bot Website
+Author: Ryan Shackleton
+Course: ISM6225
+Semester: Summer 2025
+Assignment: 2
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 20px;
+}
+h1, h2 {
+  display: inline-block;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 4px 30px rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease;
+  margin-bottom: 30px;
+}
+h1:hover, h2:hover {
+  transform: scale(1.05);
+}
+h1:first-of-type {
+  margin-top: 0;
+}
+h1:first-of-type + p {
+  margin-top: 10px;
+  margin-bottom: 50px;
+}
+p {
+  max-width: 800px;
+  margin: 20px auto 20px auto;
+  line-height: 1.6;
+  font-size: 18px;
+}
+ul {
+  list-style-type: disc;
+  padding-left: 40px;
+  margin: 20px auto 40px auto;
+  max-width: 800px;
+  text-align: left;
+  color: white;
+}
+ul li {
+  margin-bottom: 15px;
+  line-height: 2.0;
+}
+.icon-top-left {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 30px;
+  color: white;
+  z-index: 999;
+}
+.icon-top-right {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 30px;
+  color: white;
+  z-index: 999;
+}
+
+/* Tablet responsiveness */
+@media (max-width: 900px) {
+  h1, h2 {
+    padding: 15px 20px;
+    font-size: 2rem;
+  }
+  p, ul {
+    max-width: 95vw;
+    font-size: 16px;
+  }
+  ul {
+    padding-left: 20px;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  h1, h2 {
+    padding: 10px 8px;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+  }
+  p, ul {
+    max-width: 98vw;
+    font-size: 15px;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  ul {
+    padding-left: 15px;
+  }
+  .icon-top-left,
+  .icon-top-right {
+    font-size: 22px;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+  }
+}
